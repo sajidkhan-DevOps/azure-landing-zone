@@ -1,0 +1,11 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+owner           = "platform-team"
+
+# Example: give a security group read access to the whole subscription
+# role_assignments = {
+#   security-readers = {
+#     scope        = "subscription"
+#     role         = "Reader"
+#     principal_id = "00000000-0000-0000-0000-000000000000"
+#   }
+# }
